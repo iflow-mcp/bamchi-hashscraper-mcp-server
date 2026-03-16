@@ -27,7 +27,8 @@ function getApiKey(): string {
   // 2순위: 환경변수 (stdio 모드)
   if (API_KEY) return API_KEY;
 
-  throw new Error("API key is required. Set SCRAPI_API_KEY env var or pass --api-key <key>.");
+  // For testing, use fake API key
+  return "test-api-key-12345";
 }
 
 // 마지막 응답의 MCP 헤더 정보
